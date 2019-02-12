@@ -1,0 +1,8 @@
+## Wat zijn de bestaande visies omtrent 'citizen science'?
+
+
+
+
+**Bronnen**
+1. [Irwin, A. (2018, 23 oktober). _No PhDs needed: how citizen science is transforming research_.](https://www.nature.com/articles/d41586-018-07106-5)
+2. [Stilgoe, J. (2016, 8 november). _Is citizen science the future of research or a recipe for bad science?_ ](https://www.theguardian.com/science/political-science/2016/nov/08/is-citizen-science-the-future-of-research-or-a-recipe-for-bad-science)
