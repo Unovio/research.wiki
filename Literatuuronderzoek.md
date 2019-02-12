@@ -1,6 +1,6 @@
 ## Wat zijn de bestaande visies omtrent 'citizen science'?
 
-
+![Inzichten Map](https://github.com/Unovio/research/blob/master/images/Inzichten-map.jpg)
 
 
 **Bronnen**
