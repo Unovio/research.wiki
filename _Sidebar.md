@@ -1,6 +1,6 @@
 ### [Product Biografie](https://github.com/Unovio/research/wiki)
 **Identity Memo**
-* [Mindmap _citizen science_]()
+* [Mindmap _citizen science_](https://github.com/Unovio/research/wiki/Mindmap)
 
 **Start onderzoek** 
 * [Literatuuronderzoek](https://github.com/Unovio/research/wiki/Literatuuronderzoek)
