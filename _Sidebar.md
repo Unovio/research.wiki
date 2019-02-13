@@ -4,6 +4,7 @@
 
 **Start onderzoek** 
 * [Literatuuronderzoek](https://github.com/Unovio/research/wiki/Literatuuronderzoek)
-* [Persona](https://github.com/Unovio/research/wiki/Persona)
-* [Visuele inspiratie](https://github.com/Unovio/research/wiki/Visuele-inspiratie)
+   * [Inzichten Map](https://github.com/Unovio/research/wiki/Inzichten-Map)
+   * [Persona](https://github.com/Unovio/research/wiki/Persona)
+   * [Visuele inspiratie](https://github.com/Unovio/research/wiki/Visuele-inspiratie)
 * [Dieren in de stad](https://github.com/Unovio/research/wiki/Dieren-in-de-stad)
